@@ -1,0 +1,12 @@
+trimesh
+pyglet<2
+python-fcl
+numpy<2
+scipy
+pin
+tqdm
+point-cloud-utils
+scikit-learn
+scikit-image
+numba
+cvxpy

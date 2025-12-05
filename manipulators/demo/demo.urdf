@@ -1,0 +1,32 @@
+<?xml version="1.0" ?>
+<robot name="simple">
+    <link name="link_0">
+    </link>
+    <link name="link_1">
+    </link>
+    <link name="link_2">
+    </link>
+    <link name="link_3">
+    </link>
+    <joint name="joint_1" type="revolute">
+        <origin rpy="0 0 0" xyz="0 0 0.0"/>
+        <parent link="link_0"/>
+        <child link="link_1"/>
+        <axis xyz="0 0 1"/>
+        <limit effort="87" lower="-3.14" upper="3.14" velocity="2.1750"/>
+    </joint>
+    <joint name="joint_2" type="revolute">
+        <origin rpy="0 0 0" xyz="0 0 0.0"/>
+        <parent link="link_1"/>
+        <child link="link_2"/>
+        <axis xyz="0 1 0"/>
+        <limit effort="87" lower="-3.14" upper="3.14" velocity="2.1750"/>
+    </joint>
+    <joint name="joint_3" type="revolute">
+        <origin rpy="0 0 0" xyz="0 0 0.4"/>
+        <parent link="link_2"/>
+        <child link="link_3"/>
+        <axis xyz="0 1 0"/>
+        <limit effort="87" lower="-3.14" upper="3.14" velocity="2.1750"/>
+    </joint>
+</robot>
