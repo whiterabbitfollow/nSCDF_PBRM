@@ -7,7 +7,7 @@ This is the project repository for the paper:
 
 __A neural signed configuration distance function for path planning of picking manipulators__
 
-A preview version can be found at: TODO
+A preview version can be found at: https://arxiv.org/abs/2502.16205
 
 For proprietary reasons, the robots used in the paper are not included in this repo. We instead provide a 3 DOF demo manipulator.
 
